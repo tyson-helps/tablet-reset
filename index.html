@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Simple, large-print instructions to factory reset a Samsung tablet.">
+<title>Reset Your Samsung Tablet</title>
+<style>
+  :root {
+    --ink: #1a1f4d;
+    --accent: #6b5bd6;
+    --bg: #f5f3ff;
+    --card-from: #eef0ff;
+    --card-to: #e8e3ff;
+    --tip: #555;
+    --done: #2e7d32;
+    --screen-border: #1a4d8f;
+  }
+
+  * { box-sizing: border-box; }
+
+  html { -webkit-text-size-adjust: 100%; }
+
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    color: var(--ink);
+    background: var(--bg);
+    line-height: 1.45;
+    margin: 0;
+    padding: 1.25rem;
+    max-width: 56rem;
+    margin-inline: auto;
+  }
+
+  h1 {
+    text-align: center;
+    font-size: clamp(2rem, 5vw, 2.75rem);
+    color: var(--ink);
+    margin: 0 0 0.5rem 0;
+    border-bottom: 3px solid var(--accent);
+    padding-bottom: 0.5rem;
+  }
+
+  .subtitle {
+    text-align: center;
+    font-size: clamp(1.05rem, 2.5vw, 1.25rem);
+    color: #444;
+    margin: 0.75rem 0 1.5rem 0;
+  }
+
+  .nav-image {
+    text-align: center;
+    margin: 0 0 1.5rem 0;
+    background: #fff;
+    border: 2px solid var(--accent);
+    border-radius: 1rem;
+    padding: 1rem;
+  }
+
+  .nav-image img {
+    width: 100%;
+    height: auto;
+    max-width: 40rem;
+    display: block;
+    margin: 0 auto;
+  }
+
+  .nav-image .caption {
+    font-size: clamp(0.95rem, 2vw, 1.1rem);
+    color: var(--tip);
+    font-style: italic;
+    margin-top: 0.5rem;
+  }
+
+  .step {
+    border: 3px solid var(--accent);
+    border-radius: 1rem;
+    padding: 1rem 1.25rem;
+    margin-bottom: 1rem;
+    background: linear-gradient(135deg, var(--card-from) 0%, var(--card-to) 100%);
+    box-shadow: 0 2px 8px rgba(107, 91, 214, 0.12);
+  }
+
+  .step-header {
+    font-size: clamp(1.4rem, 4vw, 1.75rem);
+    font-weight: 700;
+    color: var(--ink);
+    margin: 0 0 0.5rem 0;
+  }
+
+  .step-body {
+    font-size: clamp(1.1rem, 2.8vw, 1.3rem);
+    line-height: 1.5;
+  }
+
+  .btn {
+    display: inline-block;
+    border: 1.5px solid var(--accent);
+    border-radius: 0.5rem;
+    padding: 0.1rem 0.65rem;
+    background: linear-gradient(135deg, #d8e4ff 0%, #c9b8ff 100%);
+    font-weight: 700;
+    color: var(--ink);
+    white-space: nowrap;
+  }
+
+  .screen {
+    display: inline-block;
+    border: 2px dashed var(--screen-border);
+    padding: 0.1rem 0.5rem;
+    background: #fff;
+    font-weight: 700;
+    color: var(--ink);
+    border-radius: 0.4rem;
+  }
+
+  .tip {
+    margin-top: 0.5rem;
+    font-size: clamp(0.95rem, 2.2vw, 1.05rem);
+    color: var(--tip);
+    font-style: italic;
+  }
+
+  .done {
+    text-align: center;
+    font-size: clamp(1.5rem, 4vw, 2rem);
+    font-weight: 700;
+    color: var(--done);
+    margin: 1.25rem 0 0.5rem 0;
+  }
+
+  footer {
+    text-align: center;
+    color: #888;
+    font-size: 0.85rem;
+    margin-top: 2rem;
+    padding-top: 1rem;
+    border-top: 1px solid #ddd;
+  }
+
+  /* Print styles — keep the PDF look when printed */
+  @media print {
+    body { background: #fff; padding: 0.4in; max-width: none; }
+    .step { page-break-inside: avoid; box-shadow: none; }
+    .nav-image { page-break-after: always; }
+    footer { display: none; }
+  }
+</style>
+</head>
+<body>
+
+<h1>📱 Reset Your Samsung Tablet</h1>
+<p class="subtitle">Follow each step in order. Take your time. ⏱️</p>
+
+<div class="nav-image">
+  <img src="tablet_nav.png" alt="Tablet Navigation diagram showing Power button, Volume + button, Volume − button, and other tablet parts">
+  <div class="caption">👆 Use this picture to find your buttons.</div>
+</div>
+
+<section class="step">
+  <h2 class="step-header">1️⃣ &nbsp; Turn the tablet OFF</h2>
+  <div class="step-body">
+    Press and hold the <span class="btn">Volume ➖ button</span>
+    and the <span class="btn">Power button</span> together.<br><br>
+    When the screen appears, tap <span class="screen">Power off</span>.
+    <div class="tip">💡 Wait until the screen is fully black before the next step.</div>
+    <div class="tip">🔌 Hint: Plug your tablet into a computer with the USB cable to automatically show a <strong>Power off</strong> button.</div>
+  </div>
+</section>
+
+<section class="step">
+  <h2 class="step-header">2️⃣ &nbsp; Boot to the Recovery Menu</h2>
+  <div class="step-body">
+    Press and hold the <span class="btn">Volume ➕ button</span>
+    and the <span class="btn">Power button</span> together.
+    <div class="tip">💡 Hold them both down at the same time.</div>
+  </div>
+</section>
+
+<section class="step">
+  <h2 class="step-header">3️⃣ &nbsp; Watch for the Samsung logo</h2>
+  <div class="step-body">
+    When you see the <strong>Samsung</strong> logo:<br><br>
+    ✋ Let go of the <span class="btn">Power button</span><br><br>
+    👍 Keep holding the <span class="btn">Volume ➕ button</span>
+    until you see the <strong>Android Recovery</strong> screen.
+  </div>
+</section>
+
+<section class="step">
+  <h2 class="step-header">4️⃣ &nbsp; Choose &ldquo;Wipe data&rdquo;</h2>
+  <div class="step-body">
+    Tap the <span class="btn">Volume ➖ button</span> to move down
+    until <span class="screen">Wipe data / factory reset</span> is highlighted.<br><br>
+    Then press the <span class="btn">Power button</span> to select it. ✅
+  </div>
+</section>
+
+<section class="step">
+  <h2 class="step-header">5️⃣ &nbsp; Confirm the reset</h2>
+  <div class="step-body">
+    Tap the <span class="btn">Volume ➖ button</span>
+    until <span class="screen">Factory data reset</span> is highlighted.<br><br>
+    Then press the <span class="btn">Power button</span> to confirm. ✅
+    <div class="tip">⏳ The tablet will start erasing. This may take a few minutes.</div>
+  </div>
+</section>
+
+<section class="step">
+  <h2 class="step-header">6️⃣ &nbsp; Reboot the tablet</h2>
+  <div class="step-body">
+    When it&rsquo;s done, make sure <span class="screen">Reboot system now</span> is highlighted.<br><br>
+    Press the <span class="btn">Power button</span> to restart. 🔁
+  </div>
+</section>
+
+<div class="done">🎉 All done! 🎉</div>
+
+<footer>
+  Tap your browser&rsquo;s print option to save or print these instructions.
+</footer>
+
+</body>
+</html>
